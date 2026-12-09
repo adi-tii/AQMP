@@ -1,0 +1,10 @@
+name: AQMP checks
+on: [push, pull_request]
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: make CFLAGS="-O2 -g -std=gnu11 -Wall -Wextra -Wpedantic -Werror" test
+      - run: make smoke
+      - run: make demo
