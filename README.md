@@ -75,5 +75,3 @@ This is a bounded lab prototype. It has no authenticated sessions. Run it on a t
 - `tests/` contains the deterministic replay and loopback checks.
 - `analysis/` contains the historical audit and gateway retry model.
 - `eda_scripts/` contains the original exploratory workflow with updated input and output paths.
-
-Raw captures, endpoint logs, exploratory artifacts, and the original PDF are excluded from the initial public repository. If you already have the original experiment folder, `make audit` regenerates the historical counts with Python's standard library. To run the full EDA workflow, install the packages in `requirements-eda.txt` and run `make eda`. New analysis output defaults to `build/eda` and does not overwrite the archived output.
